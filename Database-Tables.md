@@ -1,2 +1,2 @@
 DB Tables
-![image](https://user-images.githubusercontent.com/74662808/185063073-5d3f72e6-bfb7-4436-9369-8544713bbb5c.png)
+![image](https://user-images.githubusercontent.com/74662808/185072886-8c87e8b1-b44e-43b2-a4e3-e30c2793956c.png)
